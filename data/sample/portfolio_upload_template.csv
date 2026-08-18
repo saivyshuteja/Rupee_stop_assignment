@@ -1,0 +1,4 @@
+scheme_name,category,investment_amount,current_value,amc,folio_or_identifier,units,nav,purchase_date
+HDFC Flexi Cap Fund,Equity - Flexi Cap,200000,260000,HDFC,HF12345,1800,144.44,2022-06-15
+SBI Bluechip Fund,Equity - Large Cap,60000,70000,SBI,SB67890,850,82.35,2023-02-10
+Axis Liquid Fund,Debt - Liquid,30000,30500,Axis,AX24680,245,124.49,2024-01-05

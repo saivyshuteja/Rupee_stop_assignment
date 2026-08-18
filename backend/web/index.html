@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>RupeeStop | Portfolio Intelligence</title><link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <main>
+    <section class="hero"><p class="eyebrow">RupeeStop · Mutual fund intelligence</p><h1>See what matters in your portfolio.</h1><p>Evidence-backed insights on concentration, allocation, overlap and suitability.</p></section>
+    <section class="card">
+      <div class="tabs"><button class="tab active" data-tab="form">Enter portfolio</button><button class="tab" data-tab="csv">Upload CSV</button></div>
+      <form id="portfolio-form">
+        <div class="profile"><label>Risk tolerance<select name="risk_tolerance"><option value="">Not provided</option><option value="low">Low</option><option value="moderate">Moderate</option><option value="high">High</option></select></label><label>Investment horizon (years)<input name="investment_horizon_years" type="number" min="0" step="0.5" placeholder="e.g. 5"></label></div>
+        <div id="holdings"></div><button type="button" class="secondary" id="add-holding">+ Add another fund</button><button class="primary">Analyse portfolio</button>
+      </form>
+      <form id="csv-form" class="hidden"><p>Columns required: <code>scheme_name, category, investment_amount, current_value</code></p><input type="file" name="file" accept=".csv" required><button class="primary">Upload and analyse</button></form>
+      <p class="notice">This is an analytical prototype, not financial advice.</p>
+    </section>
+    <section id="loading" class="hidden loading">Analysing your portfolio…</section>
+    <section id="result" class="hidden"><div id="metrics" class="metrics"></div><h2>Prioritised insights</h2><div id="insights" class="insights"></div><div id="quality" class="quality"></div><section id="ask" class="card hidden"><h2>Ask about this analysis</h2><form id="query-form"><input id="question" placeholder="Why is my portfolio risky?" required><button class="primary">Ask</button></form><p id="answer"></p></section></section>
+  </main><template id="holding-template"><div class="holding"><input name="scheme_name" placeholder="Fund scheme name" required><input name="category" placeholder="Category (e.g. Equity - Flexi Cap)"><input name="investment_amount" type="number" min="0" placeholder="Invested amount" required><input name="current_value" type="number" min="1" placeholder="Current value" required><button type="button" class="remove">×</button></div></template><script src="/static/app.js"></script>
+</body></html>

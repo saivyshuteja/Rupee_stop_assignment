@@ -1,0 +1,8 @@
+{
+  "investor": {"risk_tolerance": "low", "investment_horizon_years": 2, "investment_goal": "Capital preservation"},
+  "holdings": [
+    {"scheme_name": "HDFC Flexi Cap Fund", "category": "Equity - Flexi Cap", "investment_amount": 200000, "current_value": 260000, "amc": "HDFC"},
+    {"scheme_name": "SBI Bluechip Fund", "category": "Equity - Large Cap", "investment_amount": 60000, "current_value": 70000, "amc": "SBI"},
+    {"scheme_name": "Axis Liquid Fund", "category": "Debt - Liquid", "investment_amount": 30000, "current_value": 30500, "amc": "Axis"}
+  ]
+}

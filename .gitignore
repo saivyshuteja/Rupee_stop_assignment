@@ -1,0 +1,8 @@
+.env
+.venv/
+myenv/
+__pycache__/
+.pytest_cache/
+data/app.db
+tmp/
+*.pyc
